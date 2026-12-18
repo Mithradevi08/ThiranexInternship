@@ -1,4 +1,4 @@
-# 🌸 Mithradevi Rajalingam - Personal Portfolio Website
+#  Mithradevi Rajalingam - Personal Portfolio Website
 
 > **Thiranex Full Stack Development Internship – Project 1**  
 > An enterprise-grade, modern personal portfolio website built with **React.js, Node.js, Express.js, and MongoDB**. Designed with a sophisticated pink-and-white theme, subtle gradients, responsive layout, animated skill bars, interactive project showcases, and a working contact API.
