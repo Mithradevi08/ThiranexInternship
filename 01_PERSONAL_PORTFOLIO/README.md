@@ -128,18 +128,3 @@ In `backend/.env`:
 PORT=5001
 MONGO_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/portfolio_db?retryWrites=true&w=majority
 ```
-*Note: If no connection string is provided, the backend seamlessly runs with an in-memory storage fallback so you can test all features right away.*
-
----
-
-## 🌐 Deployment Instructions
-
-- **Frontend on Vercel**:
-  1. Push code to GitHub.
-  2. Import `01_PERSONAL_PORTFOLIO/frontend` into Vercel.
-  3. Set framework preset to `Vite`.
-  4. Deploy!
-- **Backend on Render**:
-  1. Create a new Web Service pointing to `01_PERSONAL_PORTFOLIO/backend`.
-  2. Set Build Command to `npm install` and Start Command to `node server.js`.
-  3. Add `MONGO_URI` and `PORT` environment variables.
